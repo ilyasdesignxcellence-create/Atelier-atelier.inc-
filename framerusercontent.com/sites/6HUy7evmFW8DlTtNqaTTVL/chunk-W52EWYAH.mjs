@@ -1,0 +1,2 @@
+function t(a,e){return{description:"ATELIER is a worldwide leader in custom millwork and furniture manufacturing, blending skilled craftsmanship with cutting-edge manufacturing technology. We serve hospitality, commercial residential, and retail projects globally.",favicon:"https://framerusercontent.com/assets/ljTAVgQROgM7d1e2wdksiZtVcms.jpg",robots:"max-image-preview:large",socialImage:"https://framerusercontent.com/assets/nBXVvf5sSKUtUqQ7uAI06S68iRY.jpg",title:"ATELIER | Global Millwork + Furniture Manufacturing"}}export{t as a};
+//# sourceMappingURL=chunk-W52EWYAH.mjs.map
